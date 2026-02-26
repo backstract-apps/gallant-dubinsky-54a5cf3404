@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: env-configmap-coll-a97dd487ba704a478a0c20c456d7ea55-deployment-43838201-4c64-4f2a-92cb-7824d31e5708
+  namespace: apps-dev
+data:
+    REQUEST_LOG_METHOD: "False"
+    REQUEST_LOG_STATUS: "False"
+    REQUEST_LOG_HEADERS: "False"
+    REQUEST_LOG_BODY: "False"
+    REQUEST_LOG_URL: "False"
+    REQUEST_LOG_RESPONSE_TIME: "False"
+    REQUEST_LOG_QUERY_PARAMS: "False"
+    REQUEST_LOG_FORMAT: "Color"
